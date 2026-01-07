@@ -1,0 +1,17 @@
+camera_name: Custom HD Camera
+focal_length:
+  - 800.0
+  - 800.0
+principal_point:
+  - 640.0
+  - 360.0
+image_size:
+  - 1280
+  - 720
+distortion:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+notes: HD camera with 1280x720 resolution
